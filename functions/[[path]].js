@@ -1,0 +1,15 @@
+export function onRequest(context) {
+  const url = new URL(context.request.url);
+
+  if (url.pathname.toLowerCase().endsWith(".sk")) {
+    return new Response("Not found", {
+      status: 404,
+      headers: {
+        "content-type": "text/plain; charset=utf-8",
+        "x-robots-tag": "noindex",
+      },
+    });
+  }
+
+  return context.env.ASSETS.fetch(context.request);
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Soulless SMP portal scene</title>
+  <desc id="desc">A dark block-styled portal scene with cyan soul-fire and red nether light.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#061314"/>
+      <stop offset="0.48" stop-color="#102a2b"/>
+      <stop offset="1" stop-color="#2a1012"/>
+    </linearGradient>
+    <linearGradient id="soul" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#65fff4"/>
+      <stop offset="1" stop-color="#07918e"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <path d="M0 360h80v-44h82v72h74v-96h98v128h74v-52h72v122H0z" fill="#071011" opacity=".92"/>
+  <path d="M790 110h222v72h64v314h-78V254H804v242h-78V182h64z" fill="#071112"/>
+  <path d="M812 134h176v72h64v50H748v-50h64z" fill="#182728"/>
+  <path d="M812 256h58v238h-58zM932 256h58v238h-58zM754 450h292v54H754z" fill="#1d3434"/>
+  <path d="M842 288h118v180H842z" fill="#143d40" opacity=".72" filter="url(#glow)"/>
+  <path d="M845 300h112v158H845z" fill="#34e7df" opacity=".28"/>
+  <path d="M860 320h22v58h-22zM918 318h22v78h-22zM892 402h18v42h-18z" fill="url(#soul)" filter="url(#glow)"/>
+  <path d="M120 602h236v-54h160v40h128v-72h182v62h132v-42h242v224H0V638h120z" fill="#111716"/>
+  <path d="M0 636h1200v124H0z" fill="#0b0c0c" opacity=".48"/>
+  <path d="M172 544h34v86h-34zM184 518h10v28h-10zM520 548h34v88h-34zM532 516h10v34h-10zM1058 520h36v112h-36zM1070 488h12v36h-12z" fill="#080909"/>
+  <path d="M150 566h78v36h-78zM500 570h76v36h-76zM1032 548h88v40h-88z" fill="url(#soul)" opacity=".82" filter="url(#glow)"/>
+  <path d="M1082 96h72v330h-72zM1130 48h70v378h-70z" fill="#351112" opacity=".66"/>
+  <path d="M1100 110h22v288h-22zM1160 68h20v330h-20z" fill="#ff4f45" opacity=".86" filter="url(#glow)"/>
+  <path d="M690 612h28v70h-28zM730 604h24v78h-24zM764 620h26v62h-26z" fill="#090909"/>
+  <path d="M702 584h12v30h-12zM738 576h10v30h-10zM774 594h10v28h-10z" fill="#161616"/>
+</svg>
