@@ -8,15 +8,16 @@ Static promotional website for the Soulless SMP Minecraft Java server.
 - Version: 1.21.11
 - IP: `soulless.bubbablaze.com`
 
-## Cloudflare Pages
+## Cloudflare Workers
 
-Use these settings when connecting the GitHub repository to Cloudflare Pages:
+Use these settings when importing the GitHub repository with Workers Builds:
 
-- Framework preset: None
+- Project name: `soulless-smp-website`
+- Production branch: `main`
 - Build command: leave blank
-- Build output directory: `/`
-- Root directory: `/`
+- Deploy command: `npx wrangler deploy`
+- Root directory: leave blank
 
-After GitHub is connected to Cloudflare Pages, every push to the production branch will update the live website.
+The `wrangler.jsonc` file deploys the repository root as Workers static assets. The `.assetsignore` file prevents development files and Minecraft server scripts from being uploaded.
 
-The `_redirects` file blocks direct web access to the server Skript files when Cloudflare Pages serves the repo root.
+After GitHub is connected with Workers Builds, every push to `main` updates the live website.

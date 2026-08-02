@@ -1,0 +1,15 @@
+.git/
+.gitignore
+.repo-git/
+.assetsignore
+.env*
+*.sk
+README.md
+wrangler.jsonc
+functions/
+node_modules/
+package*.json
+bot-state.json
+discord-bot.mjs
+make_soulless_banners.py
+TheGameGridPlugin/
