@@ -266,6 +266,11 @@ dd {
   align-items: center;
 }
 
+.rules-layout {
+  grid-template-columns: minmax(220px, 0.38fr) minmax(0, 1fr);
+  align-items: start;
+}
+
 h2 {
   margin-bottom: 16px;
   font-size: clamp(2rem, 5vw, 4.5rem);
@@ -354,15 +359,35 @@ code {
   color: var(--muted);
 }
 
+.rules-groups {
+  display: grid;
+  gap: 28px;
+}
+
+.rule-group {
+  padding: 22px;
+  border: 1px solid rgba(72, 243, 233, 0.16);
+  border-radius: 8px;
+  background: rgba(8, 24, 25, 0.66);
+}
+
+.rule-group h3 {
+  margin-bottom: 16px;
+  color: var(--cyan);
+  font-size: 1.08rem;
+  text-transform: uppercase;
+}
+
 .rules-list {
   display: grid;
-  gap: 14px;
+  gap: 12px;
   margin: 0;
   padding-left: 22px;
 }
 
 .rules-list li {
   padding-left: 6px;
+  font-size: 0.96rem;
 }
 
 .rules-list strong {
